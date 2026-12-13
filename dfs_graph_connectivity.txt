@@ -18,7 +18,7 @@ void DFS(int vertex) {
 int main(void) {
     int i, j;
     int connected = 1;
-    printf("usn:1WA25CS090 date:1/12\n");
+    printf("usn:1WA25CS091 date:1/12\n");
     printf("Enter number of vertices: ");
     scanf("%d", &n);
 
